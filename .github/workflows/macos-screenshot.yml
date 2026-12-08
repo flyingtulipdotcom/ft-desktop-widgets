@@ -29,12 +29,12 @@ jobs:
       # A wallet from the public points leaderboard (api.flyingtulip.com/points/leaderboard).
       FT_CI_WALLET: "0x38A564A38Be5DFb6eF2AB765dA1e4397d03C2D62"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Run the plugin, screenshot it in SwiftBar
         run: bash .github/scripts/macos-screenshot.sh
       - name: Upload screenshots and output
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: macos-widget
           path: out/

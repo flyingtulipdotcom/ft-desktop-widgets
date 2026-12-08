@@ -29,7 +29,7 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Auto mode on this runner (Windows Server has no Widgets Board) falls back to Rainmeter and says why
         shell: powershell
@@ -101,7 +101,7 @@ jobs:
       matrix:
         os: [macos-latest, macos-14]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Any native failure falls back to the xbar plugin and says why
         run: |
